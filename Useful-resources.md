@@ -5,7 +5,9 @@
 - A very good GML formatter - https://github.com/Pizzaandy/Gobo/
 - Online version of the above formatter - https://pizzaandy.github.io/Gobo/
 - Injecting C++ code into GameMaker - https://help.gamemaker.io/hc/en-us/articles/360015676137-How-To-Create-DLL-Extensions-For-Windows-Games
-- Automated JSDoc generation tool for GML - https://morpho-monarchy.itch.io/noted-gml
+- Noted-GML, an automated JSDoc generation tool for GML - https://morpho-monarchy.itch.io/noted-gml
+- AseSync, tool to sync Asesprite sprites with GameMaker in real-time - https://sahaun.itch.io/asesync
+- GM Link, like the above, but seems newer - https://pr0te.itch.io/gm-link
 
 ## Warhammer 40k
 - Reference with stuff from 40K tabletop RPGs - https://docs.google.com/spreadsheets/d/1RFcPW6i9CUAFTxzrt8axGwW5wlAoWVeyd8weYwR1-TU/edit?usp=sharing
