@@ -1,1 +1,1 @@
-Back to [Home](https://github.com/Adeptus-Dominus/ChapterMaster/wiki)
+Back to [Main page](https://github.com/Adeptus-Dominus/ChapterMaster/wiki)
