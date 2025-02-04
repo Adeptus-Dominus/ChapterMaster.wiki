@@ -1,1 +1,1 @@
-Welcome! This is the ChapterMaster wiki for developers.
+Welcome! This is the ChapterMaster wiki for contributors and/or techy players.
