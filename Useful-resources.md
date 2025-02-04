@@ -11,3 +11,7 @@
 - 40K themed icons (seems outdated) - https://github.com/Warhammer40kGroup/wh40k-icon
 - 40K themed icons (the updated repo) - https://github.com/Certseeds/wh40k-icon
 - 40K themed icons (the page of the above repo) - https://certseeds.github.io/wh40k-icon/
+
+## GitHub
+- Refined GitHub browser extension, to improve GitHub - https://github.com/refined-github/refined-github
+- Wide GitHub browser extension, to make GitHub wide - https://github.com/fabiocchetti/wide-github/
