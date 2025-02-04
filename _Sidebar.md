@@ -1,4 +1,4 @@
-- [Main Page](https://github.com/Adeptus-Dominus/ChapterMaster/wiki)
+- [Main page](https://github.com/Adeptus-Dominus/ChapterMaster/wiki)
 - [Useful documentation](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-documentation)
   - [How does the combat works?](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/How-does-combat-works)
 - [Useful resources](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-resources)
