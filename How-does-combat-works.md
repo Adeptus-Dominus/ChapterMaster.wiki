@@ -1,4 +1,29 @@
-By @nelsonh, taken from our Discord - https://discord.com/channels/714022226810372107/1121959429546455050/1294058001266774078.
+## Combat logic
+By @sister_victoria, taken from our Discord - https://discord.com/channels/714022226810372107/1116557105705537576/1285139632618471519
+
+First, the weapon checks the target type. Checking if it's a vehicle or not. 
+
+If it IS a vehicle, any non-AP weapon treats that armor rating as 6 times higher. If it IS an AP weapon, it treats the armor rating as normal.
+
+If it's NOT a vehicle, then armor piercing weapons treat armor as though it didn't exist at all. Meanwhile, the armor piercing quality can go in the negative. I think this is to represent absolutely trash weapons, like gretchin clubs. Though I can't confirm that as I haven't looked yet.
+
+Moving on, attack_count_mod... I'll be keeping an eye on. Not sure what it does yet.
+
+Still, we see that armor damage reduction is counted not only first, but actually is FLAT. Which is a huge deal in terms of trying to understand the balance of the game. But not only that. It seems that the more attacks that a weapon generates, the less effective it is against armor? Because  '-(target_armor_value * attack_count_Mod)' 
+
+is... Well, just how that would work out. So the target of any given attack would get multiple times it's armor against weapons with a a higher attack count mod then 1.*
+
+Then after the flat reduction from armor, the damage resistance stat comes into play as a multiplier on the remaining damage from the attack.
+That makes sense, as a damage reduction percentage before a flat reduction is way, WAY more powerful.
+
+Then we move on to if (final_hit_damage_value<=0) then final_hit_damage_value=0;
+
+If any damage got past the armor, (final_hit_damage_value<=0) will always <=0 so. That's the damage it actually does. I think.
+
+Then we come onto c=shots_fired*final_hit_damage_value... Or maybe this is the actual damage... ?
+
+## Combat code order
+By @nelsonh, taken from our Discord - https://discord.com/channels/714022226810372107/1121959429546455050/1294058001266774078
 
 - First obj_ncombat is creates.
 - second scr_battle_Roster is run with the location planet and star as arguments to collect player forces in battle
