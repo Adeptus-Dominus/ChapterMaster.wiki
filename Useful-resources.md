@@ -7,3 +7,6 @@
 
 ## Warhammer 40k
 - WH40K-RPG-Reference, with all items from 40K RPGs - https://docs.google.com/spreadsheets/d/1RFcPW6i9CUAFTxzrt8axGwW5wlAoWVeyd8weYwR1-TU/edit?usp=sharing
+- 40K themed icons (seems outdated) - https://github.com/Warhammer40kGroup/wh40k-icon
+- 40K themed icons (the updated repo) - https://github.com/Certseeds/wh40k-icon
+- 40K themed icons (the page of the above repo) - https://certseeds.github.io/wh40k-icon/
