@@ -1,0 +1,8 @@
+## Useful resources
+
+How to debug GameMaker projects compiled with YYC through Visual Studio - https://help.gamemaker.io/hc/en-us/articles/21137988499741-Debugging-YYC-Builds-with-Visual-Studio
+WH40K-RPG-Reference, with all items from 40K RPGs - https://docs.google.com/spreadsheets/d/1RFcPW6i9CUAFTxzrt8axGwW5wlAoWVeyd8weYwR1-TU/edit?usp=sharing
+Command line parameters for launching GM games - https://manual.gamemaker.io/monthly/en/Settings/Command_Line_Parameters.htm
+A bunch of useful tools for GameMaker developers - https://github.com/bytecauldron/awesome-gamemaker
+A very good GML formatter - https://github.com/Pizzaandy/Gobo/
+Online version of the above formatter - https://pizzaandy.github.io/Gobo/
