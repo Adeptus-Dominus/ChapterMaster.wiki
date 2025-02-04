@@ -8,6 +8,7 @@
 - Noted-GML, an automated JSDoc generation tool for GML - https://morpho-monarchy.itch.io/noted-gml
 - AseSync, tool to sync Asesprite sprites with GameMaker in real-time - https://sahaun.itch.io/asesync
 - GM Link, like the above, but seems newer - https://pr0te.itch.io/gm-link
+- [GMLodash](https://github.com/DatZach/GMLodash), JavaScript library to GameMaker port - https://github.com/DatZach/GMLodash
 
 ## Warhammer 40k
 - Reference with stuff from 40K tabletop RPGs - https://docs.google.com/spreadsheets/d/1RFcPW6i9CUAFTxzrt8axGwW5wlAoWVeyd8weYwR1-TU/edit?usp=sharing
