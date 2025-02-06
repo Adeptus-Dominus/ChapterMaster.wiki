@@ -3,4 +3,5 @@
   - [How does the combat works?](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/How-does-combat-works)
   - [General GML hints from @sinthorion](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/General-GML-hints-from-@sinthorion)
   - [Why the game is blurry](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Why-the-game-is-blurry)
+  - [Cheat codes](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Cheat-codes)
 - [Useful resources](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-resources)
