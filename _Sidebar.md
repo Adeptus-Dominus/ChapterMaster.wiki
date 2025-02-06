@@ -1,4 +1,5 @@
 - [Main page](https://github.com/Adeptus-Dominus/ChapterMaster/wiki)
 - [Useful documentation](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-documentation)
   - [How does the combat works?](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/How-does-combat-works)
+  - [General GML hints from @sinthorion](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/General-GML-hints-from-@sinthorion)
 - [Useful resources](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-resources)
