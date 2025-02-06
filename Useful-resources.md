@@ -1,3 +1,6 @@
+## Repository specific
+- How does our bot reviewer works and what commands it has - https://docs.sourcery.ai/Code-Review/Code-Review-Introduction/
+
 ## GameMaker
 - How to debug GameMaker projects compiled with YYC through Visual Studio - https://help.gamemaker.io/hc/en-us/articles/21137988499741-Debugging-YYC-Builds-with-Visual-Studio
 - Command line parameters for launching GM games - https://manual.gamemaker.io/monthly/en/Settings/Command_Line_Parameters.htm
@@ -8,7 +11,7 @@
 - Noted-GML, an automated JSDoc generation tool for GML - https://morpho-monarchy.itch.io/noted-gml
 - AseSync, tool to sync Asesprite sprites with GameMaker in real-time - https://sahaun.itch.io/asesync
 - GM Link, like the above, but seems newer - https://pr0te.itch.io/gm-link
-- [GMLodash](https://github.com/DatZach/GMLodash), JavaScript library to GameMaker port - https://github.com/DatZach/GMLodash
+- GMLodash, JavaScript library to GameMaker port - https://github.com/DatZach/GMLodash
 
 ## Warhammer 40k
 - Reference with stuff from 40K tabletop RPGs - https://docs.google.com/spreadsheets/d/1RFcPW6i9CUAFTxzrt8axGwW5wlAoWVeyd8weYwR1-TU/edit?usp=sharing
