@@ -12,6 +12,9 @@
 - AseSync, tool to sync Asesprite sprites with GameMaker in real-time - https://sahaun.itch.io/asesync
 - GM Link, like the above, but seems newer - https://pr0te.itch.io/gm-link
 - GMLodash, JavaScript library to GameMaker port - https://github.com/DatZach/GMLodash
+- gooey, a sprite-based Gamemaker UI libarary - https://manta-ray.itch.io/gooey
+- TurboGML, a huge library of very useful scripts - https://github.com/FoxyOfJungle/TurboGML
+- Destructors, insanely useful library that helps to use non-garbage collected data types without (or less) fear of leaking memory - https://github.com/DatZach/Destructors
 
 ## Warhammer 40k
 - Reference with stuff from 40K tabletop RPGs - https://docs.google.com/spreadsheets/d/1RFcPW6i9CUAFTxzrt8axGwW5wlAoWVeyd8weYwR1-TU/edit?usp=sharing
