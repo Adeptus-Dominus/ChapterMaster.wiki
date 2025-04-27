@@ -1,8 +1,0 @@
-- [Main page](https://github.com/Adeptus-Dominus/ChapterMaster/wiki)
-- [Useful documentation](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-documentation)
-  - [How does the combat works?](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/How-does-combat-works)
-  - [General GML hints from @sinthorion](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/General-GML-hints-from-@sinthorion)
-  - [Why the game is blurry](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Why-the-game-is-blurry)
-  - [Cheat codes](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Cheat-codes)
-  - [Compiling](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Compiling)
-- [Useful resources](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-resources)
