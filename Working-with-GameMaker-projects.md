@@ -16,6 +16,8 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 - Profiling.
 - Room management.
 
+Here we'll only look at the VSCode way. If you're interested in the GameMaker way, see this instruction https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Compiling , and browse the internet for GameMaker guides.
+
 # Preparations
 - Learn what is Git, source control, GitHub and how to use them. There is no way around it.
   - If you are new to Git, then it's recommended to read the [Pro Git](https://git-scm.com/book/en/v2) book. You only need to read the first 3 chapters to comfortably work with Git, optionally chapter 6 to get more info on GitHub.
@@ -25,7 +27,7 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 - Fork the repository.
 - Clone your fork locally through Git CL or any other GUI wrapper you've chosen.
 
-# Setting up the IDE
+# Setting up the Visual Studio Code
 1. Get the Visual Studio Code (VSCode) installed, if not already.
    - (Optional) It's recommended to get the Insider version, as it's the most frequently updated one and gets all new features first.
    - (Optional) Get a hang of VSCode by reading some guides on the internet, installing some useful QoL extensions, configuring various settings, etc.
@@ -39,7 +41,3 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 
 # Working with the code
 1. Read the code, modify it, test, repeat.
-
-# The GameMaker way:
-How to compile is explained here https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Compiling .\
-How to work with the code through GameMaker IDE can be found on the internet.
