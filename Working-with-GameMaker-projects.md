@@ -19,13 +19,13 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 Here we'll only look at the VSCode. If you're interested in using the GameMaker IDE instead, see [this](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Compiling) and just skip the 1st step in that instruction.
 
 # Preparations
-- Learn what is Git, source control, GitHub and how to use them. There is no way around it.
+1. Learn what is Git, source control, GitHub and how to use them. There is no way around it.
   - If you are new to Git, then it's recommended to read the [Pro Git](https://git-scm.com/book/en/v2) book. You only need to read the first 3 chapters to comfortably work with Git, optionally chapter 6 to get more info on GitHub.
   - If you prefer a more comfortable, graphical user interface based approach to Git, instead of command line, then it's recommended to use one of the options below, both are free and popular:
     - [GitKraken](https://www.gitkraken.com/) + [Tutorials](https://www.gitkraken.com/learn/git/tutorials)
     - [SourceTree](https://www.sourcetreeapp.com/) + [Tutorials](https://confluence.atlassian.com/get-started-with-sourcetree)
-- Fork the repository.
-- Clone your fork locally through Git CL or any other GUI wrapper you've chosen.
+2. Fork the repository.
+3. Clone your fork locally through Git CL or any other GUI wrapper you've chosen.
 
 # Setting up the Visual Studio Code
 1. Get the Visual Studio Code (VSCode) installed, if not already.
