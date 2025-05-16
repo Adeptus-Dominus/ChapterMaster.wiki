@@ -41,3 +41,4 @@ Here we'll only look at the VSCode. If you're interested in using the GameMaker 
 
 # Working with the code
 1. Read the code, modify it, test, repeat.
+2. Get accustomed to some [basic styling guidelines](https://github.com/Adeptus-Dominus/ChapterMaster/blob/main/docs/CODE_STYLE.md).
