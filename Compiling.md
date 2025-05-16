@@ -9,7 +9,7 @@ There are generally two main ways of working with a **GameMaker** project: throu
 
 Nonetheless, some things will have to be done through **GameMaker**, even if you use other IDEs, including VSCode, such as: 
 - Most of the sprite management.
-- Debugging with breakpoints, function steps and real-time debugging are not supported by Stitch at the moment.
+- Debugging with breakpoints, function steps and real-time debugging.
 
 ### The Visual Studio Code + Stitch way:
 
@@ -22,18 +22,15 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
    - (Optional) Watch [this guide video](https://youtu.be/N0wnHauUQjA?si=GPQ22a_LyZq3Y9LP) that covers basic features of **Stitch**, made by its creator.
    - (Optional) Edit various **Stitch** specific settings, to improve your QoL.
    - (Optional) It's recommended to disable "Run in Terminal" **Stitch** option. This allows you to goto error lines that come up in the output window and custom color output lines. The explanation is in the "Stitch Runner Panel" section on [this page](https://marketplace.visualstudio.com/items?itemName=bscotch.bscotch-stitch-vscode).
-3. Press "Ctrl+Shift+P" when in VSCode and write "Stitch Set GameMaker Version", select the option with the same name, in the list, find and set the version to **v2023.11.1.129**. 
-4. Run the game by pressing F5 or finding the run button on the **Stitch** panel.
-5. Wait for it to download the **GameMaker** version you've selected and build the game.
-6. Play the game!
-7. (Optional) Read the code, modify it, test, repeat.
+3. Run the game by pressing F5 or finding the run button on the **Stitch** panel.
+4. Wait for it to download the **GameMaker** version you've selected and build the game.
+5. Play the game!
+6. (Optional) Read the code, modify it, test, repeat.
 
 ### The GameMaker way:
 0. Download the project, by finding the green "<>Code" button and selecting "Download ZIP".
    - (Optional) If you want to contribute and know how to use Git/GitHub - clone the repository, otherwise check some basic Git guides first.
-1. Get the [GameMaker](https://gamemaker.io/en/) installed.
-   - Only version up to 2023.11.1 are working with this project, as of now.
-   - Here is a direct link for the **GameMaker** [v2023.11.1.129](https://gms.yoyogames.com/GameMaker-Installer-2023.11.1.129.exe), that most of the collaborators use at the moment.
+1. Get the latest [GameMaker Beta](https://releases.gamemaker.io/release-notes/2024/1400) installed.
 2. Find ChapterMaster.yyp in the cloned/downloaded project folder and open it with **GameMaker**.
 3. In **GameMaker**, click the Run button or press F5 to build the project and start the game.
 4. Play the game!
