@@ -40,6 +40,7 @@ Here we'll only look at the VSCode. If you're interested in using the GameMaker 
 5. Ensure that the game launches and works, exit.
 
 # Working with the code
-1. Read the code, modify it, test, repeat.
-2. Get accustomed to some [basic styling guidelines](https://github.com/Adeptus-Dominus/ChapterMaster/blob/main/docs/CODE_STYLE.md).
-3. Check the list of some [useful resources](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-resources).
+- Read the code, modify it, test, repeat.
+- Check some general [GML hints](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/General-GML-hints-from-@sinthorion).
+- Get accustomed to some [basic styling guidelines](https://github.com/Adeptus-Dominus/ChapterMaster/blob/main/docs/CODE_STYLE.md).
+- Check the list of some [useful resources](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Useful-resources).
