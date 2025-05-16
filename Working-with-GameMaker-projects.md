@@ -16,7 +16,7 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 - Profiling.
 - Room management.
 
-Here we'll only look at the VSCode. If you're interested in using the GameMaker IDE instead, see this instruction https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Compiling and just skip the 1st step in that instruction.
+Here we'll only look at the VSCode. If you're interested in using the GameMaker IDE instead, see [this](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Compiling) and just skip the 1st step in that instruction.
 
 # Preparations
 - Learn what is Git, source control, GitHub and how to use them. There is no way around it.
