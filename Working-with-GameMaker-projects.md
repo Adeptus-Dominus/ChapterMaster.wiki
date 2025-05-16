@@ -1,4 +1,4 @@
-# Foreword
+# Introduction
 
 There are generally two main ways of working with a **GameMaker** project: through **Visual Studio Code** or through **GameMaker**.
 
