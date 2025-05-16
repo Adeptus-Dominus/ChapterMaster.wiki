@@ -14,12 +14,12 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 - Room management.
 
 ### Starting out
-- Download the project, by finding the green "<>Code" button and selecting "Download ZIP".
-   - (Optional) If you want to contribute and know how to use Git/GitHub - fork and/or clone the repository, otherwise check some basic Git guides first.
 - If you are new to Git, then it's recommended to read the [Pro Git](https://git-scm.com/book/en/v2) book. You only need to read the first 3 chapters to comfortably work with Git, optionally chapter 6 to get more info on GitHub.
 - If you prefer a more comfortable, graphical user interface based approach to Git, instead of command line, then it's recommended to use one of the options below, both are free and popular:
   - [GitKraken](https://www.gitkraken.com/) + [Tutorials](https://www.gitkraken.com/learn/git/tutorials)
   - [SourceTree](https://www.sourcetreeapp.com/) + [Tutorials](https://confluence.atlassian.com/get-started-with-sourcetree)
+- Fork the repository.
+- Clone the project through Git CL or any other GUI wrapper you've chosen.
 
 ### Visual Studio Code + Stitch
 1. Get the Visual Studio Code (VSCode) installed, if not already.
