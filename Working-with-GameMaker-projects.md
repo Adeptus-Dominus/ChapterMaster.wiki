@@ -1,4 +1,4 @@
-## How to compile and/or work with the project
+## How to compile and work with the project
 There are generally two main ways of working with a **GameMaker** project: through **Visual Studio Code** or through **GameMaker**.
 
 - Working through **GameMaker** may prove to be a pure torture, as their IDE is very bad and the app itself generally has very bad performance, as such generally is not recommended if you plan on working with the code. Only use if you have to.
