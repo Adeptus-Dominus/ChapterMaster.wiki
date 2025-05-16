@@ -1,6 +1,6 @@
-# Introduction
+## Introduction
 
-# GameMaker vs VSCode+Stitch
+## GameMaker vs VSCode+Stitch
 
 There are generally two main ways of working with a **GameMaker** project: through **Visual Studio Code** or through **GameMaker**.
 
@@ -18,7 +18,7 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 
 Here we'll only look at the VSCode. If you're interested in using the GameMaker IDE instead, see [this](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Compiling) and just skip the 1st step in that instruction.
 
-# Preparations
+## Preparations
 1. Learn what is Git, source control, GitHub and how to use them. There is no way around it.
    - If you are new to Git, then it's recommended to read the [Pro Git](https://git-scm.com/book/en/v2) book. You only need to read the first 3 chapters to comfortably work with Git, optionally chapter 6 to get more info on GitHub.
    - If you prefer a more comfortable, graphical user interface based approach to Git, instead of command line, then it's recommended to use one of the options below, both are free and popular:
@@ -27,7 +27,7 @@ Here we'll only look at the VSCode. If you're interested in using the GameMaker 
 2. Fork the repository.
 3. Clone your fork locally through Git CL or any other GUI wrapper you've chosen.
 
-# Setting up the Visual Studio Code
+## Setting up the Visual Studio Code
 1. Get the Visual Studio Code (VSCode) installed, if not already.
    - (Optional) It's recommended to get the Insider version, as it's the most frequently updated one and gets all new features first.
    - (Optional) Get a hang of VSCode by reading some guides on the internet, installing some useful QoL extensions, configuring various settings, etc.
@@ -39,7 +39,7 @@ Here we'll only look at the VSCode. If you're interested in using the GameMaker 
 4. Run the game by pressing F5 or finding the run button on the **Stitch** panel, wait for it to download the **GameMaker** version and build the game.
 5. Ensure that the game launches and works, exit.
 
-# Working with the code
+## Working with the code
 - Read the code, modify it, test, repeat.
 - Check some general [GML hints](https://github.com/Adeptus-Dominus/ChapterMaster/wiki/General-GML-hints-from-@sinthorion).
 - Get accustomed to some [basic styling guidelines](https://github.com/Adeptus-Dominus/ChapterMaster/blob/main/docs/CODE_STYLE.md).
