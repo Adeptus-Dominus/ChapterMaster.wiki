@@ -10,6 +10,8 @@ There are generally two main ways of working with a **GameMaker** project: throu
 Nonetheless, some things will have to be done through **GameMaker**, even if you use other IDEs, including VSCode, such as: 
 - Most of the sprite management.
 - Debugging with breakpoints, function steps and real-time debugging.
+- Profiling.
+- Room management.
 
 ### The Visual Studio Code + Stitch way:
 
