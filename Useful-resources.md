@@ -15,8 +15,7 @@
   - https://github.com/bytecauldron/awesome-gamemaker
 - **Gobo** - a very good GML formatter
   - https://github.com/Pizzaandy/Gobo/
-- **Gobo Online** - web version of the above formatter
-  - https://pizzaandy.github.io/Gobo/
+  - https://pizzaandy.github.io/Gobo/ - web version.
 - **Noted-GML** - an automated JSDoc generation tool for GML
   - https://morpho-monarchy.itch.io/noted-gml
 - **AseSync** - tool to sync Asesprite sprites with GameMaker in real-time
