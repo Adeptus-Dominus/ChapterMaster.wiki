@@ -1,4 +1,5 @@
-## How to compile and work with the project
+# Foreword
+
 There are generally two main ways of working with a **GameMaker** project: through **Visual Studio Code** or through **GameMaker**.
 
 - Working through **GameMaker** may prove to be a pure torture, as their IDE is very bad and the app itself generally has very bad performance, as such generally is not recommended if you plan on working with the code. Only use if you have to.
@@ -13,7 +14,7 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 - Profiling.
 - Room management.
 
-### 1. Preparations
+# Preparations
 - Learn what is Git, source control, GitHub and how to use them. There is no way around it.
   - If you are new to Git, then it's recommended to read the [Pro Git](https://git-scm.com/book/en/v2) book. You only need to read the first 3 chapters to comfortably work with Git, optionally chapter 6 to get more info on GitHub.
   - If you prefer a more comfortable, graphical user interface based approach to Git, instead of command line, then it's recommended to use one of the options below, both are free and popular:
@@ -22,7 +23,7 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 - Fork the repository.
 - Clone your fork locally through Git CL or any other GUI wrapper you've chosen.
 
-### 2. Setting up the IDE
+# Setting up the IDE
 1. Get the Visual Studio Code (VSCode) installed, if not already.
    - (Optional) It's recommended to get the Insider version, as it's the most frequently updated one and gets all new features first.
    - (Optional) Get a hang of VSCode by reading some guides on the internet, installing some useful QoL extensions, configuring various settings, etc.
@@ -34,9 +35,9 @@ Nonetheless, some things will have to be done through **GameMaker**, even if you
 4. Run the game by pressing F5 or finding the run button on the **Stitch** panel, wait for it to download the **GameMaker** version and build the game.
 5. Ensure that the game launches and works, exit.
 
-### 3. Working with the code
+# Working with the code
 1. Read the code, modify it, test, repeat.
 
-### The GameMaker way:
+# The GameMaker way:
 How to compile is explained here https://github.com/Adeptus-Dominus/ChapterMaster/wiki/Compiling .\
 How to work with the code through GameMaker IDE can be found on the internet.
