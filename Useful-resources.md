@@ -13,10 +13,12 @@
 ## GameMaker extensions/software
 - **Awesome-Gamemaker** - a curated list of awesome libraries, snippets, guides, and projects for GameMaker
   - https://github.com/bytecauldron/awesome-gamemaker
+  - https://github.com/EttyKitty/awesome-gamemaker - version by @EttyKitty, reformatted into tables, added current status of resources (active/inactive/etc).
 - **Gobo** - a very good GML formatter
   - https://github.com/Pizzaandy/Gobo/
   - https://pizzaandy.github.io/Gobo/ - web version.
-  - https://ettykitty.github.io/Gobo/ - web version by EttyKitty, with additional options.
+  - https://github.com/EttyKitty/Gobo - version by @EttyKitty, with additional options.
+  - https://ettykitty.github.io/Gobo/ - web version of the above.
 - **Noted-GML** - an automated JSDoc generation tool for GML
   - https://morpho-monarchy.itch.io/noted-gml
 - **AseSync** - tool to sync Asesprite sprites with GameMaker in real-time
